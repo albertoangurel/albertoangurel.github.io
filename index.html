@@ -1,89 +1,103 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="'viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>Alberto Angurel</title>
-
-        <meta name="keywords" content="Alberto Angurel">
-        <meta name="description" content="Personal webpage of Alberto Angurel Andres">
-        <link rel="stylesheet" href="Assets/layout.css">
-        <link rel="stylesheet" href="Assets/layout_home.css">
-        
-        <meta name="google-site-verification" content="NgoagZ4M58h4a0D8qLyl0eNk5DXVSvA16LPzfUueswM" />
-    </head>
-
-    <body>
-
-    
-             
-                <nav>
-                    <ul class="sidebar">
-                        <li onclick=hideSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#5f6368"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
-                        <li class="nav-item"><a  href="#">Home</a></li>
-                        <li class="nav-item"><a  href="CV/">CV</a></li>
-                        <li class="nav-item"><a  href="Research/">Research</a></li>
-                        <li class="nav-item"><a  href="Talks/">Talks</a></li>
-                        <li class="nav-item"><a  href="Teaching/">Teaching</a></li>
-                    </ul>
-                    <ul class="navbar">
-                        <li><a><h1>Alberto Angurel Andrés</h1></a></li>
-                        <li class="hideOnMobile"><a href="#">Home</a></li>
-                        <li class="hideOnMobile"><a href="CV/">CV</a></li>
-                        <li class="hideOnMobile"><a href="Research/">Research</a></li>
-                        <li class="hideOnMobile"><a href="Talks/">Talks</a></li>
-                        <li class="hideOnMobile"><a href="Teaching/">Teaching</a></li>
-                        <li class="menu-button" onclick=showSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="52px" viewBox="0 -960 960 960" width="52px" fill="#5f6368"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
-                    </ul>
-                </nav>
-
-        
-        
-
-                <br>  
-                <br> 
-
-<div id="profile-image">     
-<img src="images/japan.png" alt="Alberto Angurel" width=400 height=auto/>
-</div>  
-   
-<br>  
-<br>      
-<div id="description">
-<h3>About me</h3> <br>
-I am a fourth year PhD candidate in Mathematics working under the supervision of <a href="https://www.maths.nottingham.ac.uk/plp/pmzcw/">Christian Wuthrich</a> at the <a href="https://www.nottingham.ac.uk/mathematics/">University of Nottingham</a>.
-<br><br>Previously, I did an MSc in Mathematics at the Autonomous University of Madrid. My thesis was titled <a href="https://libros.uam.es/tfm/catalog/view/1258/2136/2437">Mazur's Control Theorem</a> and was supervised by <a href="https://sites.google.com/site/danielmaciascastillo/">Daniel Macías Castillo</a>. Before that, I did a double BSc in Mathematics and Physics at the Complutense University of Madrid.
-<br><br>My research hightlights are listed below:
-<ul >
-    <br><li>Extension of the theory of Euler and Kolyvagin systems to control Selmer groups of rank zero.</li>
-    <br><li>Algorithm to compute the Galois structure of the Selmer group of an elliptic curve in terms of the modular symbols.</li>
-    <br> <li>Development of the theory of cartesian systems.</li>
-</ul>
-<br><br> In addition to continuing my previous works, my current research interests also include:
-<ul >
-    <br><li>Horizontal Iwasawa theory.</li>
-    <br><li>Extension of the Euler system method to non-abelian Selmer schemes.</li>
-    <br><li>Non-standard mathematics.</li>
-</ul>
-<br><br>I can be contacted at <a href="alberto.angurelandres@nottingham.ac.uk">alberto.angurelandres@nottingham.ac.uk</a>. 
-<br><br> Last updated: July 2026 <br><br><br>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Alberto Angurel Andrés, mathematics PhD candidate and researcher in algebraic number theory.">
+    <title>Alberto Angurel Andrés</title>
+    <link rel="stylesheet" href="Assets/layout.css">
+    <meta name="google-site-verification" content="NgoagZ4M58h4a0D8qLyl0eNk5DXVSvA16LPzfUueswM">
+    <script src="Assets/curve-data.js" defer></script>
+    <script src="Assets/curve.js" defer></script>
+</head>
+<body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-name" href="index.html"><span class="site-mark" aria-hidden="true">∑</span> Alberto Angurel Andrés</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="CV/index.html">CV</a>
+                <a href="Research/index.html">Research</a>
+                <a href="Talks/index.html">Talks</a>
+                <a href="Teaching/index.html">Teaching</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main" class="site-main" tabindex="-1">
+<section class="home-hero">
+    <div class="hero-copy">
+        <p class="eyebrow">Algebraic number theory</p>
+        <h1>Alberto Angurel<br>Andrés</h1>
+        <p class="lede">PhD candidate in Mathematics at the University of Nottingham.</p>
+        <div class="hero-actions">
+            <a class="button" href="Research/index.html">Explore my research <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="mailto:alberto.angurel@gmail.com">Contact me</a>
+        </div>
+    </div>
+    <figure class="hero-photo">
+        <img src="images/japan.png" alt="Alberto Angurel Andrés" width="2451" height="2650">
+    </figure>
+</section>
+<div class="home-content">
+    <section class="about">
+        <h2>About me</h2>
+        <p>I have completed my PhD in Mathematics working under the supervision of <a href="https://www.maths.nottingham.ac.uk/plp/pmzcw/">Christian Wuthrich</a> at the <a href="https://www.nottingham.ac.uk/mathematics/">University of Nottingham</a>.</p>
+        <p>Previously, I did an MSc in Mathematics at the Autonomous University of Madrid. My thesis was titled <a href="https://libros.uam.es/tfm/catalog/view/1258/2136/2437">Mazur’s Control Theorem</a> and was supervised by <a href="https://sites.google.com/site/danielmaciascastillo/">Daniel Macías Castillo</a>. Before that, I did a double BSc in Mathematics and Physics at the Complutense University of Madrid.</p>
+    </section>
+    <figure class="curve">
+        <canvas width="560" height="320" tabindex="0" aria-label="Elliptic curve point picker" aria-describedby="curve-instructions"></canvas>
+        <figcaption>
+            <span>Elliptic curve explorer</span>
+            <span id="curve-equation">y² = x³ − x</span>
+        </figcaption>
+        <div class="curve-controls curve-picker">
+            <div class="curve-actions">
+                <button type="button" id="curve-change" aria-expanded="false" aria-controls="curve-options">Change curve</button>
+                <button type="button" id="curve-mode">Finite-field arithmetic</button>
+                <button type="button" id="curve-change-prime" aria-expanded="false" aria-controls="curve-field" hidden>Change prime</button>
+            </div>
+            <div id="curve-options" class="curve-settings" hidden>
+                <label for="curve-model">Curve</label>
+                <select id="curve-model"></select>
+                <form id="curve-custom" class="curve-custom" hidden>
+                    <label for="curve-a">A</label>
+                    <input type="number" id="curve-a" value="-1" min="-1000000" max="1000000" step="any" required>
+                    <label for="curve-b">B</label>
+                    <input type="number" id="curve-b" value="0" min="-1000000" max="1000000" step="any" required>
+                    <button type="submit">Apply curve</button>
+                    <p id="curve-custom-error" role="alert" hidden></p>
+                </form>
+            </div>
+            <div id="curve-field" class="curve-settings" hidden>
+                <label for="curve-prime">Prime p</label>
+                <select id="curve-prime"></select>
+            </div>
+            <p id="curve-instructions" class="curve-sr-only" aria-live="polite">Click the plot to place P, then Q. With the plot focused, use the arrow keys and Enter.</p>
+            <dl class="curve-coordinates" aria-live="polite" aria-atomic="true">
+                <div class="curve-coordinate curve-coordinate-p">
+                    <dt>P</dt>
+                    <dd id="curve-coordinate-p"></dd>
+                </div>
+                <div class="curve-coordinate curve-coordinate-q">
+                    <dt>Q</dt>
+                    <dd id="curve-coordinate-q"></dd>
+                </div>
+                <div class="curve-coordinate curve-coordinate-sum">
+                    <dt>P + Q</dt>
+                    <dd id="curve-coordinate-sum"></dd>
+                </div>
+            </dl>
+        </div>
+    </figure>
 </div>
-<br><br>
-
-<script>
-function showSidebar(){
-const sidebar=document.querySelector('.sidebar')
-sidebar.style.display='flex'
-}
-
-function hideSidebar(){
-    const sidebar=document.querySelector('.sidebar')
-sidebar.style.display='none'
-}
-
-</script>
-
-
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>Alberto Angurel Andrés</span>
+            <a href="mailto:alberto.angurel@gmail.com">alberto.angurel@gmail.com</a>
+        <small>Last updated July 2026</small>
+        </div>
+    </footer>
 </body>
-
 </html>
