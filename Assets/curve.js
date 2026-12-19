@@ -5,7 +5,6 @@ const ctx = canvas.getContext("2d");
 
 if (ctx) {
     const get = id => document.getElementById(id);
-    const model = get("curve-model");
     const customForm = get("curve-custom");
     const customError = get("curve-custom-error");
     const supportedPrimes = [...new Set(ellipticCurveData.flatMap(item => Object.keys(item.fields)))].map(Number);
@@ -392,7 +391,7 @@ if (ctx) {
     changeButton.addEventListener("click", () => {
         optionsPanel.hidden = !optionsPanel.hidden;
         changeButton.setAttribute("aria-expanded", String(!optionsPanel.hidden));
-        if (!optionsPanel.hidden) model.focus();
+        if (!optionsPanel.hidden) get("curve-a").focus();
     });
     modeButton.addEventListener("click", () => {
         finite = !finite;
@@ -409,16 +408,6 @@ if (ctx) {
         if (!fieldPanel.hidden) primeSelect.focus();
     });
 
-    model.addEventListener("change", () => {
-        customForm.hidden = model.value !== "custom";
-        customError.hidden = true;
-        if (customForm.hidden) {
-            curve = ellipticCurveData[model.value];
-            reset();
-        } else {
-            get("curve-a").focus();
-        }
-    });
     customForm.addEventListener("submit", event => {
         event.preventDefault();
         const a = get("curve-a").valueAsNumber;
@@ -440,7 +429,5 @@ if (ctx) {
         reset();
     });
     primeSelect.addEventListener("change", reset);
-    model.replaceChildren(...ellipticCurveData.map((item, i) => new Option(item.equation, i)),
-        new Option("Custom A and B", "custom"));
     reset();
 }

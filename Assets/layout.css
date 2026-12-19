@@ -384,8 +384,6 @@ ol.standard { padding-inline-start: 1.5rem; }
     gap: .5rem;
 }
 
-.curve-custom[hidden] { display: none; }
-
 .curve-custom input {
     width: 100%;
     min-width: 0;
